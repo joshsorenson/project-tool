@@ -16,8 +16,8 @@ npm install -g project-picker
 
 ### From GitHub
 ```bash
-git clone https://github.com/your-username/project-picker.git
-cd project-picker
+git clone https://github.com/joshsorenson/project-tool.git
+cd project-tool
 npm install
 npm link
 ```
@@ -74,7 +74,7 @@ git init
 git add .
 git commit -m "Initial commit"
 git branch -M main
-git remote add origin https://github.com/your-username/project-picker.git
+git remote add origin https://github.com/joshsorenson/project-tool.git
 git push -u origin main
 ```
 
@@ -88,7 +88,7 @@ git push -u origin main
 4. Tag a release in this repo (e.g. `v1.0.0`)
 5. Install with:
 ```bash
-brew tap your-username/project-picker
+brew tap joshsorenson/project-picker
 brew install project-picker
 ```
 

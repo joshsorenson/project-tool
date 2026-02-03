@@ -2,8 +2,8 @@ require "language/node"
 
 class ProjectPicker < Formula
   desc "Open any project in Claude Code from an interactive list"
-  homepage "https://github.com/your-username/project-picker"
-  url "https://github.com/your-username/project-picker/archive/refs/tags/v1.0.0.tar.gz"
+  homepage "https://github.com/joshsorenson/project-tool"
+  url "https://github.com/joshsorenson/project-tool/archive/refs/tags/v1.0.0.tar.gz"
   sha256 "REPLACE_WITH_TARBALL_SHA256"
   license "MIT"
 

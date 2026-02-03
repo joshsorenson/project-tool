@@ -24,6 +24,14 @@
   "keywords": ["cli", "projects", "claude", "claude-code", "project-manager"],
   "author": "",
   "license": "MIT",
+  "homepage": "https://github.com/joshsorenson/project-tool",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/joshsorenson/project-tool.git"
+  },
+  "bugs": {
+    "url": "https://github.com/joshsorenson/project-tool/issues"
+  },
   "dependencies": {
     "inquirer": "^9.2.12",
     "chalk": "^5.3.0"
